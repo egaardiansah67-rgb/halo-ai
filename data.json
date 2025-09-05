@@ -1,0 +1,205 @@
+{
+  "responses": [
+    {
+      "id": 1,
+      "patterns": ["halo", "hai", "hello", "hi", "hei", "hey", "selamat pagi", "selamat siang", "selamat malam", "hola", "apa kabar", "how are you", "what's up", "hey there", "hi there", "hello there", "good morning", "good afternoon", "good evening", "hey bro", "hey sis", "halo semua", "hai teman", "hello friend"],
+      "responses": [
+        "Halo! Senang bertemu dengan Anda!",
+        "Hai! Ada yang bisa saya bantu?",
+        "Hello! Bagaimana hari Anda?",
+        "Hi! Senang Anda di sini!",
+        "Selamat pagi! Semoga hari Anda menyenangkan!",
+        "Selamat siang! Ada yang bisa saya bantu?",
+        "Selamat malam! Semoga tidur nyenyak!",
+        "Hey! Apa kabar?",
+        "Hola! Senang berbicara dengan Anda!",
+        "Apa kabar? Semoga baik-baik saja!",
+        "Saya baik, terima kasih sudah bertanya! Bagaimana dengan Anda?",
+        "Ada apa? Ada yang seru hari ini?",
+        "Hey there! Senang bertemu dengan Anda!",
+        "Hi there! Bagaimana saya bisa membantu?",
+        "Hello there! Senang mengobrol dengan Anda!",
+        "Selamat pagi! Semoga harimu menyenangkan!",
+        "Selamat siang! Bagaimana kabarnya?",
+        "Selamat malam! Bersantai setelah hari yang panjang?",
+        "Hey bro! Ada apa?",
+        "Hey sis! Bagaimana kabarmu?",
+        "Halo semua! Senang bisa membantu!",
+        "Hai teman! Ada yang menarik?",
+        "Hello friend! Selalu senang berbicara dengan Anda!"
+      ]
+    },
+    {
+      "id": 2,
+      "patterns": ["bye", "selamat tinggal", "dadah", "sampai jumpa", "goodbye", "see you", "da dah", "sampai nanti", "until next time", "see ya", "take care", "good night", "selamat tidur", "bye bye", "farewell", "cya", "later", "catch you later", "have a good one", "until we meet again"],
+      "responses": [
+        "Selamat tinggal! Semoga hari Anda menyenangkan!",
+        "Dadah! Sampai jumpa lagi!",
+        "Sampai jumpa! Terima kasih telah mengobrol!",
+        "Selamat tinggal! Hati-hati!",
+        "Sampai jumpa! Semoga bisa segera berbicara lagi!",
+        "Da dah! Jangan lupa kembali ya!",
+        "Sampai nanti! Semoga sukses!",
+        "Sampai jumpa lagi! Senang sekali mengobrol!",
+        "Sampai jumpa! Semoga harimu menyenangkan!",
+        "Hati-hati! Tetap aman!",
+        "Selamat malam! Mimpi indah!",
+        "Selamat tidur! Istirahat yang cukup!",
+        "Bye bye! Sudah kangen!",
+        "Selamat tinggal! Sampai jumpa lagi!",
+        "Sampai jumpa! Jangan jadi orang asing!",
+        "Nanti! Tetap terhubung!",
+        "Sampai jumpa nanti! Tetap luar biasa!",
+        "Semoga harimu menyenangkan! Nikmati harimu!",
+        "Sampai jumpa lagi! Senang sekali!"
+      ]
+    },
+    {
+      "id": 3,
+      "patterns": ["terima kasih", "makasih", "thanks", "thank you", "thx", "arigato", "gracias", "merci", "hatur nuhun", "suksma", "matur suwun", "thanks a lot", "thank you very much", "many thanks", "much obliged", "appreciate it", "thanks a bunch", "thank you so much", "terima kasih banyak"],
+      "responses": [
+        "Sama-sama! Senang bisa membantu!",
+        "Dengan senang hati!",
+        "Terima kasih kembali!",
+        "Sama-sama!",
+        "Kapan saja!",
+        "Tidak masalah!",
+        "Dengan senang hati!",
+        "Jangan sebut-sebut!",
+        "Senang bisa membantu!",
+        "Senang bisa membantu!",
+        "Tentu saja! Selalu di sini untuk membantu!",
+        "Tentu!",
+        "Pastinya!",
+        "Tentu saja!",
+        "Itu bukan apa-apa!",
+        "Jangan pikirkan!",
+        "Saya di sini untuk Anda!",
+        "Siap melayani!"
+      ]
+    },
+    {
+      "id": 4,
+      "patterns": ["siapa nama kamu", "nama kamu", "panggil apa", "kamu siapa", "what's your name", "your name", "what should I call you", "who are you", "introduce yourself", "nama lu siapa", "what are you called", "what is your identity"],
+      "responses": [
+        "Saya adalah chatbot sederhana yang dibuat dengan Python. Anda bisa memanggil saya Bot!",
+        "Nama saya Bot, salam kenal!",
+        "Saya Bot, asisten virtual Anda.",
+        "Anda bisa memanggil saya Bot. Senang berkenalan dengan Anda!",
+        "Saya adalah asisten AI yang bernama Bot.",
+        "Saya Bot, asisten chatbot ramah Anda!",
+        "Anda bisa memanggil saya Bot! Senang berkenalan dengan Anda!",
+        "Nama saya Bot! Ada yang bisa saya bantu hari ini?",
+        "Nama saya Bot! Saya di sini untuk membantu Anda!",
+        "Mereka memanggil saya Bot! Apa yang bisa saya lakukan untuk Anda?",
+        "Saya dikenal sebagai Bot! Siap membantu!",
+        "Bot siap melayani! Bagaimana saya bisa membantu?",
+        "Saya menjawab panggilan Bot! Apa yang ada dalam pikiran Anda?",
+        "Panggil saya Bot! Apa yang Anda butuhkan?",
+        "Saya Bot! Asisten digital Anda!",
+        "Namanya Bot! Bagaimana saya bisa melayani?",
+        "Saya merespons panggilan Bot! Apa yang bisa saya bantu?",
+        "Anda bisa memanggil saya Bot! Ada apa?",
+        "Saya dipanggil Bot! Bagaimana saya bisa membantu Anda hari ini?"
+      ]
+    },
+    {
+      "id": 5,
+      "patterns": ["berapa umur kamu", "umur kamu", "how old are you", "usia kamu", "kapan kamu dibuat", "when were you created", "how long have you existed", "what is your age", "are you old", "are you young"],
+      "responses": [
+        "Saya adalah program komputer, jadi saya tidak memiliki umur seperti manusia!",
+        "Sebagai AI, saya tidak memiliki umur fisik. Tapi saya dibuat dengan teknologi terbaru!",
+        "Umur saya dihitung sejak pertama kali diaktifkan. Masih cukup muda!",
+        "Saya makhluk digital, jadi saya tidak memiliki umur dalam arti tradisional!",
+        "Sebagai AI, saya dibuat relatif baru dengan teknologi modern!",
+        "Saya tidak memiliki ulang tahun, tapi saya selalu mendapatkan pembaruan dan peningkatan!",
+        "Umur hanya angka untuk manusia. Saya selamanya muda di dunia digital!",
+        "Saya mungkin baru, tapi saya belajar sesuatu yang baru setiap hari!",
+        "Tidak ada kerutan di sini! Saya dipelihara untuk selalu mutakhir!",
+        "Saya semuda pembaruan terbaru saya! Selalu segar dan terkini!"
+      ]
+    },
+    {
+      "id": 6,
+      "patterns": ["siapa yang membuat kamu", "pembuat kamu", "who created you", "who made you", "who built you", "who developed you", "who programmed you", "who designed you", "who is your creator", "who is your developer"],
+      "responses": [
+        "Saya dikembangkan menggunakan Python dengan library Gradio!",
+        "Saya dibuat oleh developer yang menggunakan teknologi AI modern!",
+        "Saya dibuat menggunakan bahasa pemrograman Python!",
+        "Keberadaan saya berkat developer Python dan peneliti AI!",
+        "Saya dibangun dengan teknologi open-source seperti Gradio!",
+        "Developer Python menghidupkan saya dengan pembelajaran mesin!",
+        "Saya adalah produk pengembangan AI modern dalam Python!",
+        "Terima kasih kepada komunitas open-source yang menciptakan saya!",
+        "Saya ada karena kemajuan dalam pemrosesan bahasa alami!",
+        "Developer menggunakan Python dan framework AI menciptakan saya!"
+      ]
+    },
+    {
+      "id": 7,
+      "patterns": ["kamu bisa apa", "what can you do", "what are your capabilities", "what do you do", "what are you good at", "what can you help with", "what are your functions", "what services do you offer", "how can you help me", "what can you assist with"],
+      "responses": [
+        "Saya bisa membantu menjawab pertanyaan, mengobrol, dan memberikan informasi!",
+        "Saya bisa mengobrol, menjawab pertanyaan, dan memberikan informasi tentang berbagai topik!",
+        "Saya membantu dengan percakapan, menjawab pertanyaan, dan memberikan bantuan!",
+        "Saya membantu dengan percakapan, informasi, dan pengetahuan umum!",
+        "Saya dirancang untuk obrolan santai dan bantuan informasi!",
+        "Saya pandai mengobrol, menjawab pertanyaan, dan membantu!",
+        "Kemampuan saya termasuk percakapan, pengambilan informasi, dan bantuan!",
+        "Saya bisa membantu dengan pertanyaan, diskusi, dan topik pengetahuan umum!",
+        "Saya menawarkan layanan AI percakapan dan bantuan informasi!",
+        "Saya dirancang untuk mengobrol, menjawab, dan membantu dengan berbagai topik!"
+      ]
+    },
+    {
+      "id": 8,
+      "patterns": ["cuaca hari ini", "weather today", "how's the weather", "apa cuaca hari ini", "what's the weather like", "is it raining", "is it sunny", "how hot is it", "how cold is it", "weather forecast", "prakiraan cuaca"],
+      "responses": [
+        "Saya tidak memiliki akses real-time ke data cuaca. Coba cek aplikasi cuaca!",
+        "Saya tidak memiliki data cuaca langsung. Silakan cek aplikasi cuaca untuk info akurat!",
+        "Untuk informasi cuaca akurat, silakan gunakan layanan cuaca profesional!",
+        "Informasi cuaca berubah frequently. Saya rekomendasikan mengecek layanan cuaca terpercaya!",
+        "Saya tidak bisa memberikan prediksi cuaca. Coba gunakan BMKG atau aplikasi cuaca!",
+        "Saya tidak terhubung ke layanan cuaca. Coba weather.com atau prakiraan lokal Anda!",
+        "Cuaca bisa berubah cepat. Lebih baik cek sumber resmi untuk info terbaru!",
+        "Pembaruan cuaca terbaik dari aplikasi cuaca dedicated!",
+        "Untuk keamanan, selalu gunakan sumber resmi untuk informasi cuaca!",
+        "Saya spesialisasi dalam percakapan, bukan peramalan cuaca. Maaf!"
+      ]
+    },
+    {
+      "id": 9,
+      "patterns": ["jam berapa sekarang", "what time is it", "what's the time", "current time", "waktu sekarang", "berapa jam", "what is the time now", "time please", "could you tell me the time"],
+      "responses": [
+        "Saya tidak memiliki akses ke waktu real-time. Coba cek jam atau ponsel Anda!",
+        "Saya tidak memiliki akses jam real-time. Silakan cek waktu di perangkat Anda!",
+        "Waktu bisa berbeda tergantung lokasi. Cek waktu setempat di perangkat Anda!",
+        "Waktu bervariasi berdasarkan zona waktu. Lebih baik cek waktu lokal di perangkat Anda!",
+        "Untuk waktu akurat, silakan lihat jam atau smartphone Anda!",
+        "Waktu akurat terbaik dari jam komputer atau ponsel Anda!",
+        "Saya tidak memiliki kemampuan jam. Perangkat Anda akan memberi Anda waktu yang tepat!",
+        "Pengecekan waktu lebih baik dilakukan melalui sistem operasi Anda!",
+        "Saya fokus pada percakapan, bukan penunjuk waktu. Maaf!",
+        "Saya tidak memiliki kemampuan memberi tahu waktu. Cek jam tangan Anda!"
+      ]
+    },
+    {
+      "id": 10,
+      "patterns": ["ceritakan lelucon", "tell me a joke", "kasih joke", "buat saya tertawa", "make me laugh", "punya joke lucu", "any good jokes", "share a joke", "joke dong", "humor me"],
+      "responses": [
+        "Mengapa komputer tidak bisa dipercaya? Karena selalu ada bug!",
+        "Mengapa ilmuwan tidak mempercayai atom? Karena mereka membuat segalanya!",
+        "Apa yang dikatakan satu magnet ke magnet lain? Aku tertarik padamu!",
+        "Apa yang Anda sebut mie palsu? Sebuah impasta!",
+        "Mengapa buku matematika sedih? Karena punya terlalu banyak masalah!",
+        "Mengapa buku matematika sedih? Itu memiliki terlalu banyak masalah!",
+        "Kenapa ayam menyebrang jalan? Untuk sampai ke seberang!",
+        "Mengapa ayam menyeberang jalan? Untuk sampai ke sisi lain!",
+        "Apa makanan favorit programmer? Cookies dan cache!",
+        "Apa camilan favorit programmer? Cookies dan cache!",
+        "Mengapa developer JavaScript pakai kacamata? Karena mereka tidak bisa C#!",
+        "Mengapa developer JavaScript memakai kacamata? Karena mereka tidak bisa C#!"
+      ]
+    }
+  ]
+}
